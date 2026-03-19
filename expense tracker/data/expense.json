@@ -1,0 +1,33 @@
+{
+    "last_index": 4,
+    "expenses": [
+        {
+            "id": 1,
+            "amount": 500,
+            "category": "food",
+            "description": "i ate a lot of food",
+            "created_at": "Sun, 21 Dec 2025 07:14:05"
+        },
+        {
+            "id": 2,
+            "amount": 5000,
+            "category": "fashion",
+            "description": "i brought a dress",
+            "created_at": "Sun, 21 Dec 2025 07:14:29"
+        },
+        {
+            "id": 3,
+            "amount": 1700,
+            "category": "party",
+            "description": "i went to a party",
+            "created_at": "Sun, 21 Dec 2025 07:14:42"
+        },
+        {
+            "id": 4,
+            "amount": 6000,
+            "category": "party",
+            "description": "i went to a party again",
+            "created_at": "Sun, 21 Dec 2025 07:24:06"
+        }
+    ]
+}

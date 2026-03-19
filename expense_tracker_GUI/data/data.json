@@ -1,0 +1,23 @@
+{
+    "lastExpense": 2,
+    "expenses": [
+        {
+            "1": {
+                "id": 1,
+                "amount": 100,
+                "category": "fruits",
+                "description": "i ate a fruit",
+                "created_At": "2025 25 Thu 13:30:35 "
+            }
+        },
+        {
+            "2": {
+                "id": 2,
+                "amount": 100,
+                "category": "fruits",
+                "description": "i ate a fruit",
+                "created_At": "2025 25 Thu 13:31:11 "
+            }
+        }
+    ]
+}

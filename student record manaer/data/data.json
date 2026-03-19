@@ -1,0 +1,20 @@
+[
+    {
+        "name": "karki",
+        "age": 18,
+        "grade": "B+",
+        "std_id": 123456
+    },
+    {
+        "name": "duryodhan",
+        "age": 16,
+        "grade": "A+",
+        "std_id": 234567
+    },
+    {
+        "name": "hemraj",
+        "age": 188,
+        "grade": "B+",
+        "std_id": 56789
+    }
+]
